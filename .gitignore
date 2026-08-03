@@ -1,0 +1,14 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
